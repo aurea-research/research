@@ -1,0 +1,9 @@
+[Unit]
+Description=Executa a coleta FIM no login e retoma após cada lote
+
+[Timer]
+OnStartupSec=1min
+OnUnitInactiveSec=10min
+
+[Install]
+WantedBy=timers.target

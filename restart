@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec systemctl --user restart --no-block distill-llm.service

@@ -1,0 +1,21 @@
+[Unit]
+Description=Coleta FIM para destilação do Qwen
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/src/aurea-research
+EnvironmentFile=%h/.config/distill-llm/credentials.env
+Environment=PYTHONUNBUFFERED=1
+Environment=DISTILL_WARP=1
+Environment=DISTILL_PLAYGROUND=1
+Environment=PATH=%h/.local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/uv run --script distill.py
+Nice=15
+CPUWeight=10
+CPUQuota=25%
+IOWeight=10
+MemoryHigh=768M
+MemoryMax=1G
+TimeoutStartSec=infinity
+TimeoutStopSec=165
+KillMode=mixed

@@ -1,0 +1,26 @@
+# Artefatos locais da coleta e avaliação
+/seeds.jsonl
+/eval_holdout.jsonl
+/dataset_nvidia_distill.jsonl
+/data/
+/logs
+/bin/
+
+# Credenciais e estado local
+.env
+.env.*
+credentials.env
+/.aws/
+/.codex/
+/.agents/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Estado operacional do pipeline Go
+/pipeline.sqlite
+/pipeline.sqlite-shm
+/pipeline.sqlite-wal
+/pipeline.sqlite.*.lock

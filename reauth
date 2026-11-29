@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Reautentica o Playground da NVIDIA sem parar a destilação.
+# O worker libera o perfil, esta janela abre o login e, ao pressionar Enter,
+# a sessão nova é recarregada em tempo real pelo worker.
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")/proxy/playground"
+exec bun cli.ts login
