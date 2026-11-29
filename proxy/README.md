@@ -1,4 +1,9 @@
-# Aurea inference integrations
+<!-- Aurea header -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aurea-research/branding/main/assets/readme/research.svg" width="960" alt="Aurea">
+  <h1>Aurea Inference Integrations</h1>
+  <p>Local Chat Completions and the NVIDIA Playground client.</p>
+</div>
 
 The Rust proxy lives in the [models repository](https://github.com/aurea-research/models). The NVIDIA Playground client is also available from the research checkout.
 
@@ -100,3 +105,10 @@ Em `proxy/playground`, rode `bun run playground serve`. O proxy usa o perfil do 
 Passe o ID do modelo no campo `model`. Se o cliente exigir uma chave, use um valor local fictício. Para Claude Code, configure `ANTHROPIC_BASE_URL=http://127.0.0.1:8788`, `ANTHROPIC_AUTH_TOKEN=local` e selecione `--model minimaxai/minimax-m3.1-flash`.
 
 Envie ferramentas OpenAI em `tools[].function` com `parameters`, ou ferramentas Claude em `tools[]` com `input_schema`. O cliente executa a ferramenta e envia o resultado na próxima requisição. Use `role: "tool"` e `tool_call_id` no formato OpenAI, ou um bloco `tool_result` com `tool_use_id` no formato Claude. Ambos os endpoints retornam JSON por padrão e SSE com `"stream": true`. Os eventos chegam ao final da geração. A conversão Claude cobre texto e ferramentas personalizadas.
+
+<!-- Aurea footer -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aurea-research/branding/main/assets/readme/footer.svg" width="960" alt="">
+  <p><a href="https://github.com/aurea-research">Aurea on GitHub</a></p>
+  <p><a href="https://github.com/aurea-research/research">Research</a> · <a href="https://github.com/aurea-research/training">Training</a> · <a href="https://github.com/aurea-research/branding">Branding</a> · <a href="https://github.com/aurea-research/models">Models</a></p>
+</div>
